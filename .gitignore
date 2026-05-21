@@ -76,3 +76,5 @@ uploads/
 "Start Log UI.bat"
 "Start Log UI.cmd"
 "Start Log UI.url"
+start_ui.bat
+create_shortcut.py
